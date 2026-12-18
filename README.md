@@ -6,6 +6,11 @@
 
 At midnight the fridge light is the only spotlight where leftover rice gets to audition as a main character.
 
-Run: `OUTPUT_DIR=/tmp/out python3 main.py`
+## How to run
 
-108 characters · sha256 `d6d3a51bb5de82ed1ba13fc4cbdeb8418adf80dda4d352a28a0bbdc5eaa510c9`
+Export `OUTPUT_DIR` with the path where the result should go, then
+invoke `python3 main.py`. The line appears on stdout and is also
+written to `entry.txt` in that directory, followed by a newline.
+If the variable is missing, `MAKEFUN_OUTPUT_DIR` is tried, and
+`/output` is used when neither is set. Pure standard library,
+same output every time.
